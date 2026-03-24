@@ -6,7 +6,7 @@ export default function DeleteInventory() {
   const [items, setItems] = useState([])
   const [message, setMessage] = useState('')
   const [error, setError] = useState('')
-
+//asyn function 
   const fetchItems = async () => {
     try {
       setError('')
